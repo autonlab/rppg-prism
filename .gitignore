@@ -1,0 +1,64 @@
+# Python
+env/
+.venv/
+/uv.lock
+**/__pycache__/
+**/*.pyc
+**/*.egg-info/
+.pytest_cache/
+dist/
+build/
+
+# Local data and outputs
+data/
+hub/
+scratch/
+containers/data/
+preprocessed/
+outputs/
+results/
+experiments/
+tutorials/
+*-data/
+
+# Large/generated artifacts
+*.avi
+*.h5
+*.hdf5
+*.ipynb
+*.jpeg
+*.jpg
+*.json
+*.mat
+*.mcap
+*.mov
+*.mp4
+*.npy
+*.npz
+*.parquet
+*.pdf
+*.pkl
+*.gif
+!/docs/illustrations/protocol.gif
+*.png
+!/docs/brand/auton_logo.png
+!/docs/brand/cmu-wordmark-horizontal-r.png
+*.pt
+*.pth
+*.tflite
+*.wav
+*.xlsx
+*.csv
+
+# Local scripts and generated reports that are not part of the public artifact
+requirements-lock.txt
+scripts/README.md
+scripts/add_to_bin.sh
+scripts/field_test.py
+scripts/heart_rates_mapping.csv
+scripts/scene_splitter.py
+
+# Editor/system files
+.cache/
+.vscode/
+.DS_Store

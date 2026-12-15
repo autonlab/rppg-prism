@@ -1,0 +1,45 @@
+cff-version: 1.2.0
+message: "If you use the NATURE benchmark or PRISM, please cite the paper below."
+type: software
+title: "NATURE outdoor heart-rate benchmark and PRISM evaluation code"
+repository-code: "https://github.com/autonlab/rppg-prism"
+authors:
+  - family-names: Morales
+    given-names: Cecilia
+  - family-names: Agrawal
+    given-names: Pushpak
+  - family-names: Li
+    given-names: Kai
+  - family-names: Teh
+    given-names: Fanurs C.E.
+  - family-names: Siciński
+    given-names: Piotr
+  - family-names: Dubrawski
+    given-names: Artur
+preferred-citation:
+  type: conference-paper
+  title: "Training-Free, Real-Time Remote Heart-Rate Estimation for Outdoor and Resource-Constrained Deployment"
+  authors:
+    - family-names: Morales
+      given-names: Cecilia
+    - family-names: Agrawal
+      given-names: Pushpak
+    - family-names: Li
+      given-names: Kai
+    - family-names: Teh
+      given-names: Fanurs C.E.
+    - family-names: Siciński
+      given-names: Piotr
+    - family-names: Dubrawski
+      given-names: Artur
+  collection-title: "Proceedings of the AAAI Conference on Artificial Intelligence"
+  conference:
+    name: "41st AAAI Conference on Artificial Intelligence (AAAI-27)"
+    city: Montréal
+    country: CA
+    date-start: "2027-02-16"
+    date-end: "2027-02-23"
+  publisher:
+    name: "AAAI Press"
+  notes: "Special Track on AI for Social Impact"
+  year: 2027

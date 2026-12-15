@@ -1,0 +1,82 @@
+fs: 30.0
+window_size_sec: 10.0
+# The default bandpass filter also enforces its own 10-frame minimum.
+min_window_len_frames: 9
+prism:
+  lams: [0.01, 0.05, 0.1, 0.5, 1.0]
+  alphas: [0.5, 0.6, 0.7, 0.8, 0.9]
+  k: 0.33
+  c_band_low: [0.5, 3.0]
+  c_band_high: [0.75, 4.0]
+fft:
+  use_bandpass: true
+# Optional UBFC-PHYS exclusions. They are ignored when no sequence name matches.
+exclusions:
+  list:
+    - s3_T1
+    - s8_T1
+    - s9_T1
+    - s26_T1
+    - s28_T1
+    - s30_T1
+    - s31_T1
+    - s32_T1
+    - s33_T1
+    - s40_T1
+    - s52_T1
+    - s53_T1
+    - s54_T1
+    - s56_T1
+    - s1_T2
+    - s4_T2
+    - s6_T2
+    - s8_T2
+    - s9_T2
+    - s11_T2
+    - s12_T2
+    - s13_T2
+    - s14_T2
+    - s19_T2
+    - s21_T2
+    - s22_T2
+    - s25_T2
+    - s26_T2
+    - s27_T2
+    - s28_T2
+    - s31_T2
+    - s32_T2
+    - s33_T2
+    - s35_T2
+    - s38_T2
+    - s39_T2
+    - s41_T2
+    - s42_T2
+    - s45_T2
+    - s47_T2
+    - s48_T2
+    - s52_T2
+    - s53_T2
+    - s55_T2
+    - s5_T3
+    - s8_T3
+    - s9_T3
+    - s10_T3
+    - s13_T3
+    - s14_T3
+    - s17_T3
+    - s22_T3
+    - s25_T3
+    - s26_T3
+    - s28_T3
+    - s30_T3
+    - s32_T3
+    - s33_T3
+    - s35_T3
+    - s37_T3
+    - s40_T3
+    - s47_T3
+    - s48_T3
+    - s49_T3
+    - s50_T3
+    - s52_T3
+    - s53_T3
